@@ -1,0 +1,25 @@
+version: "1.0.0"
+description: "Arduino-style EEPROM API backed by ESP-IDF NVS (no Arduino dependency)"
+url: "https://github.com/drfhaust/nvs-eeprom"
+repository: "https://github.com/drfhaust/nvs-eeprom.git"
+documentation: "https://github.com/drfhaust/nvs-eeprom#readme"
+issues: "https://github.com/drfhaust/nvs-eeprom/issues"
+maintainers:
+  - "Olaifa Oluwadara Daniel <akolaifa4@gmail.com>"
+license: "MIT"
+
+targets:
+  - esp32
+  - esp32s2
+  - esp32s3
+  - esp32c3
+  - esp32c5
+  - esp32c6
+  - esp32h2
+
+dependencies:
+  idf:
+    version: ">=5.0.0"
+
+examples:
+  - path: examples/basic

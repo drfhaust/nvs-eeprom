@@ -1,0 +1,4 @@
+dependencies:
+  drfhaust/nvs-eeprom:
+    version: "*"
+    override_path: "../../../"
